@@ -1,6 +1,6 @@
 # Windows
 
-TBD
+Coming in August 2023.
 
 # macOS
 
