@@ -1,11 +1,13 @@
 # Windows
 
-Coming in August 2023.
+Download the latest version here:
+
+https://github.com/nyu-mlab/iot-inspector-client/releases/tag/Inspector2-test
 
 # macOS
 
-TBD
+Coming soon by the end of August 2023.
 
 # Linux
 
-TBD
+Coming soon by the end of August 2023.
