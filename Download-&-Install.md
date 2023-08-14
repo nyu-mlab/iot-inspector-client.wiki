@@ -1,4 +1,4 @@
-# Windows
+# Windows 10 & 11
 
 We have tested on 64-bit Intel-based Windows 10 and 11. Not tested on 32-bit or ARM-based (or other architectures).
 
