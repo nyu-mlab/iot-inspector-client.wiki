@@ -15,6 +15,17 @@ We have tested on 64-bit Intel-based Windows 10 and 11. Not tested on 32-bit or 
 ## Uninstalling IoT Inspector
 1. Delete the `IoT-Inspector-Package` folder. This will also remove all user-generated data and config files in the same folder.
 2. Use Windows' built-in functionality ("Add or Remove Programs") to remove Npcap from the system.
+
+
+## Questions?
+
+Ask in our [Discussion Board](https://github.com/nyu-mlab/iot-inspector-client/discussions/199) or email [iot-inspector-study@nyu.edu](mailto:iot-inspector-study@nyu.edu).
+
+----
+
+
+
+
 # macOS
 
 Coming soon by the end of August 2023.
@@ -23,6 +34,3 @@ Coming soon by the end of August 2023.
 
 Coming soon by the end of August 2023.
 
-# Questions?
-
-Ask in our [Discussion Board](https://github.com/nyu-mlab/iot-inspector-client/discussions/199) or email [iot-inspector-study@nyu.edu](mailto:iot-inspector-study@nyu.edu).
