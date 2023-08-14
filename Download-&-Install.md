@@ -22,3 +22,7 @@ Coming soon by the end of August 2023.
 # Linux
 
 Coming soon by the end of August 2023.
+
+# Questions?
+
+Ask in our [Discussion Board](https://github.com/nyu-mlab/iot-inspector-client/discussions/199) or email [iot-inspector-study@nyu.edu](mailto:iot-inspector-study@nyu.edu).
