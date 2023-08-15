@@ -21,6 +21,8 @@ We have tested on 64-bit Intel-based Windows 10 and 11. Not tested on 32-bit or 
 
 Ask in our [Discussion Board](https://github.com/nyu-mlab/iot-inspector-client/discussions/199) or email [iot-inspector-study@nyu.edu](mailto:iot-inspector-study@nyu.edu).
 
+Sign up for [our mailing list](https://forms.gle/yrMXoX64hHtPQyNQ6) to receive updates!
+
 ----
 
 
@@ -28,9 +30,35 @@ Ask in our [Discussion Board](https://github.com/nyu-mlab/iot-inspector-client/d
 
 # macOS
 
-Coming soon by the end of August 2023.
+We will release the precompiled binaries by the end of August 2023. Sign up for [our mailing list](https://forms.gle/yrMXoX64hHtPQyNQ6) to receive updates!
+
+For now, please compile from source. You will need Python and Git already set up on your system. You'll also need to be familiar with terminals. The instructions below have been tested on macOS Ventura.
+
+Run the following in your terminal:
+
+```
+git clone https://github.com/nyu-mlab/iot-inspector-client.git
+cd iot-inspector-client
+python3 -m venv env
+source env/bin/activate
+pip install -r requirements-general.txt
+```
+
+To run, do the following
+
+```
+source env/bin/activate
+cd ui
+./start.bash
+
+```
+
+----
 
 # Linux
 
-Coming soon by the end of August 2023.
+Not tested on Linux yet, although you're welcome to try following the macOS-based instructions.
 
+We will share more details by the end of August 2023.
+
+Sign up for [our mailing list](https://forms.gle/yrMXoX64hHtPQyNQ6) to receive updates!
