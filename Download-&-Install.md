@@ -2,6 +2,8 @@
 
 We have tested on 64-bit Intel-based Windows 10 and 11. Not tested on 32-bit or ARM-based (or other architectures).
 
+See [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)) to get a feel of the process first.
+
 ## Installation Instructions
 
 1. Make sure to download and install [npcap](https://npcap.com/dist/npcap-1.76.exe) first.
