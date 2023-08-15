@@ -20,6 +20,8 @@ To learn how Inspector scans the network and captures the traffic, look at the `
 
 To learn how Inspector constructs the user interface, follow the `ui/start.bash` command.
 
+See [Developers' Guide](https://github.com/nyu-mlab/iot-inspector-client/wiki/Guide-for-Developers-and-Contributors) for more information.
+
 
 ## For researchers
 
