@@ -8,11 +8,13 @@ See [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/S
 
 1. Make sure to download and install [npcap](https://npcap.com/dist/npcap-1.76.exe) first.
 2. Download [this zip file](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip). Extract all contents to anywhere you choose.
-3. Once the zip file is extracted, go inside the `IoT-Inspector-Package` folder and double-click the `IoT Inspector` shortcut icon. Do not move the icon elsewhere. Keep it within the same folder. This shortcut will take care of installing, updating, and launching IoT Inspector.
+3. Once the zip file is extracted, go inside the `IoT-Inspector-Package` folder and double-click the `IoT Inspector` shortcut icon. Do not move the icon elsewhere. Keep it within the same folder. This shortcut will take care of installing, updating, and launching IoT Inspector. See the screenshot below.
+
+![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/bf433d06-1518-44bf-82cf-a637554bfdbe)
 
 ## Running IoT Inspector
 
-1. Double-click the `IoT Inspector` shortcut icon. This shortcut will take care of updating and launching IoT Inspector every time.
+1. Double-click the `IoT Inspector` shortcut icon (see above screenshot). This shortcut will take care of updating and launching IoT Inspector every time.
 
 ## Uninstalling IoT Inspector
 1. Delete the `IoT-Inspector-Package` folder. This will also remove all user-generated data and config files in the same folder.
@@ -52,7 +54,6 @@ To run, do the following
 source env/bin/activate
 cd ui
 ./start.bash
-
 ```
 
 ----
