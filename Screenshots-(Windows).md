@@ -1,4 +1,6 @@
-# Installing on Windows 10
+# Installing IoT Inspector
+
+(The instructions below apply to both Windows 10 and 11.)
 
 Before you install IoT Inspector on Windows, make sure to install [Npcap](https://npcap.com/dist/npcap-1.76.exe) first. 
 
@@ -36,4 +38,28 @@ Once installation is successful, a browser window will open, as shown below:
 
 You're now free to use IoT Inspector!
 
+# Running IoT Inspector
+
+Just double-click on the "IoT Inspector" shortcut icon, and you're good to go. Remember: Do not move the icon to somewhere else. If you'd like to move, move the entire "IoT-Inspector-Package" folder.
+
+![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/49512621-bc8b-45b3-9f05-02a236851492)
+
+When you run IoT Inspector for the first time, you might see a screen like below -- lots of unknown devices. Just wait for a few minutes as IoT Inspector captures more data from your network:
+
+![Screenshot 2023-08-15 133922](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/cf211f3e-2719-453c-b3c2-f04126e6707f)
+
+For example, this is the screen for my Amazon Echo:
+
+![Screenshot 2023-08-15 134212](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/740c17b1-286e-4013-8605-bbfc68657997)
+
+I can check what countries my Amazon Echo communicates with:
+
+![Screenshot 2023-08-15 134140](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/3f2d6524-26b5-488e-b967-5d3a2493e098)
+
+
+# Closing IoT Inspector
+
+Click the "Quit IoT Inspector" button on the webpage, or simply close this terminal window:
+
+![Screenshot 2023-08-15 134406](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/b4ae4a14-d6c3-422f-9d60-169914ac9239)
 
