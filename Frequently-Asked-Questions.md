@@ -1,6 +1,6 @@
 You are being invited to take part in a research study. Before you decide to participate in this study, it is important that you understand why the research is being done and what it will involve. Please take the time to read the following information carefully. Please [ask the researchers](/site/post/contact-us/) if there is anything that is not clear or if you need more information.
 
-To read more about how we collect your data, scroll down using [this link](#privacy-and-data-collectiony).
+To read more about how we collect your data, scroll down using [this link](##privacy-and-data-collection).
 
 
 
