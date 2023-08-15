@@ -1,3 +1,5 @@
+Select your platform: [Windows](#windows) | [macOS](#macos) | [Linux](#linux)
+
 # Windows
 
 We have tested on 64-bit Intel-based Windows 10 and 11. Not tested on 32-bit or ARM-based (or other architectures).
