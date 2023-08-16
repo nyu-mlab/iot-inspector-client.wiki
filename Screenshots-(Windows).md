@@ -56,6 +56,32 @@ I can check what countries my Amazon Echo communicates with:
 
 ![Screenshot 2023-08-15 134140](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/3f2d6524-26b5-488e-b967-5d3a2493e098)
 
+Below is a list of my devices (some renamed accordingly):
+
+![device list](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/942006ca-ea69-4709-b14d-e862dfb08a10)
+
+What my devices are doing in general:
+
+![overall device activities](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e6bf3acd-98ce-4997-ae38-4a68a46d29f5)
+
+What domains my devices are communicating with in general:
+
+![overall device activities - domains](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/2827e8d6-cbe4-48c0-b7c8-17d82b4ec4f9)
+
+My iRobot is contacting these locations:
+
+![irobot countries](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/0bb8ee07-e363-4611-b175-b97b66d9de73)
+
+My Amazon Echo is talking to these domains:
+
+![echo - domains](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/410ef11d-d8af-4a91-9761-e0a9e7e19a59)
+![echo - domains - table](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e6fed04b-22da-4c4c-8191-9756ccc255f3)
+
+Settings page:
+
+![settings](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/1e544f6e-426d-4419-b5dd-3340460bd913)
+
+
 
 # Closing IoT Inspector
 
