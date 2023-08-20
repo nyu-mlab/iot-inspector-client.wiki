@@ -15,7 +15,7 @@ See [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/S
 
 ## Running IoT Inspector
 
-1. Double-click the `IoT Inspector` shortcut icon (see above screenshot). This shortcut will take care of updating and launching IoT Inspector every time.
+1. Double-click **the same** `IoT Inspector` shortcut icon (see above screenshot). This shortcut will take care of updating and launching IoT Inspector every time.
 
 ## Uninstalling IoT Inspector
 1. Delete the `IoT-Inspector-Package` folder. This will also remove all user-generated data and config files in the same folder.
