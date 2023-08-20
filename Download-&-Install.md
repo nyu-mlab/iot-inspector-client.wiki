@@ -13,6 +13,8 @@ See [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/S
 
 ![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/bf433d06-1518-44bf-82cf-a637554bfdbe)
 
+If you're unsure, see [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)). If you don't trust us, feel free to examine the installation package yourself, which includes the plain-text Python code. 
+
 ## Running IoT Inspector
 
 1. Double-click **the same** `IoT Inspector` shortcut icon (see above screenshot). This shortcut will take care of updating and launching IoT Inspector every time.
