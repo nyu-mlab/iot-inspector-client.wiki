@@ -28,6 +28,12 @@ Once you run the "IoT Inspector" shortcut, the installation process will start a
 
 ![Screenshot 2023-08-15 131227](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e6f16367-c062-49ea-accc-955a0e53ae20)
 
+If you are asked to install Npcap, just proceed with the default configurations:
+
+![Screenshot 2023-08-20 at 12 45 18](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/337299b4-e259-4a7c-89e3-b82bc62af897)
+![Screenshot 2023-08-20 at 12 45 32](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/4e1a257c-ebfd-47b0-b360-844f12d67dc1)
+![Screenshot 2023-08-20 at 12 45 42](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/b94ec353-2097-4a64-9b7a-acc4cab67d81)
+
 The screen below will appear frozen for a few minutes, as we are installing all the necessary Python packages. Be patient.
 
 ![Screenshot 2023-08-15 131442](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/3f1e49d1-9dcf-4e76-8533-f1b80783cc9c)
