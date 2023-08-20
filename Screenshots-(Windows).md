@@ -40,11 +40,15 @@ Once installation is successful, a browser window will open, as shown below:
 
 ![Screenshot 2023-08-15 133759](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/727150fe-67c8-410b-9c89-3ecb935e388b)
 
+There might be a warning (below). Click "Allow Access".
+
+![Screenshot 2023-08-20 at 12 49 55](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/25939d5c-8743-469e-bd3a-da90a98cc424)
+
 You're now free to use IoT Inspector!
 
 # Running IoT Inspector
 
-Just double-click on the "IoT Inspector" shortcut icon, and you're good to go. Remember: Do not move the icon to somewhere else. If you'd like to move, move the entire "IoT-Inspector-Package" folder.
+Just double-click on the same "IoT Inspector" shortcut icon, and you're good to go. Remember: Do not move the icon to somewhere else. If you'd like to move, move the entire "IoT-Inspector-Package" folder.
 
 ![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/49512621-bc8b-45b3-9f05-02a236851492)
 
