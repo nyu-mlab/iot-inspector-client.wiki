@@ -2,9 +2,7 @@
 
 (The instructions below apply to both Windows 10 and 11.)
 
-Before you install IoT Inspector on Windows, make sure to install [Npcap](https://npcap.com/dist/npcap-1.76.exe) first. 
-
-Once you have Npcap installed, download our precompiled [Zip file](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip).
+Download our precompiled [Zip file](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip).
 
 Extract it to anywhere you like, as shown below:
 
