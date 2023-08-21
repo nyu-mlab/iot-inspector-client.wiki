@@ -36,6 +36,9 @@ Note that IoT Inspector does not collect the following information:
 
 Also note that IoT Inspector is not intended to replace existing security software packages on the your system, such as Avast, McAfee, or Windows Defender. You are still strongly recommended to engage in secure computing practices, e.g., running regular system updates, not reusing passwords, enabling firewalls, and running well-known security software.
 
+## I thought this project was called Princeton IoT Inspector?
+
+Yes, you're right. When IoT Inspector was first launched, the lead developer, Danny Y. Huang, was a postdoctoral fellow at Princeton University. He has since moved to New York University (about 2 hours' drive away) to join the faculty there. Hence we have dropped the name "Princeton". It's the same project with [the same team](#who-developed-iot-inspector).
 
 ## What are the benefits of using IoT Inspector?
 
