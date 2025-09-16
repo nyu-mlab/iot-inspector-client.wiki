@@ -1,4 +1,3 @@
-# Device Identification 
 The Device Identification API predicts the vendor of IoT devices using partial or complete metadata. It is designed for incremental queries: you can call the API multiple times for the same device as new evidence becomes available (e.g., OUI → DHCP → hostnames).
 
 **Access is restricted**. API keys are issued only upon request. Please contact the maintainers to request access.
