@@ -22,8 +22,7 @@ To learn how Inspector constructs the user interface, follow the `ui/start.bash`
 
 See [Developers' Guide](https://github.com/nyu-mlab/iot-inspector-client/wiki/Guide-for-Developers-and-Contributors) for more information.
 
-IoT Inspector also performs device identification, which predicts IoT vendors from network traffic metadata (OUI, DHCP, hostnames, etc.).  
-See the [Device Identification documentation](https://github.com/nyu-mlab/iot-inspector-client/wiki/Device-Identification) for usage details.
+IoT Inspector also performs device identification, which predicts IoT vendors from network traffic metadata (OUI, DHCP, hostnames, etc.). See the [Device Identification documentation](https://github.com/nyu-mlab/iot-inspector-client/wiki/Device-Identification) for usage details.
 
 ## For researchers
 
