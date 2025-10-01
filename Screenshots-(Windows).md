@@ -122,7 +122,7 @@ When you see **Labeling in Progress**, all packets with the source or destinatio
 
 <img width="1501" height="655" alt="image" src="https://github.com/user-attachments/assets/ba3b8b7f-4f3c-4362-b2ae-81e5c67269b3" />
 
-You should see a green message stating Success, and click Label Complete, repeat the labeling again!
+You should see a green message stating Success, and click Label Complete. Repeat the labeling again!
 <img width="1787" height="864" alt="image" src="https://github.com/user-attachments/assets/ec984a73-6fc7-428d-a364-76dc2f07a707" />
 
 ## Settings
@@ -130,6 +130,9 @@ Nothing is set here, just yet
 
 <img width="1900" height="920" alt="image" src="https://github.com/user-attachments/assets/03fd0252-78c7-4109-9295-26b1937a5091" />
 
-
 # Closing IoT Inspector
+
+As IoT Inspector relies on PowerShell, click Enter, close all localhost tabs, and close the admin terminal.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/77c8a9c1-6a6f-4143-be79-af602b75b005" />
+
 
