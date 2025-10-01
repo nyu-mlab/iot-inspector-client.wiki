@@ -8,21 +8,19 @@ See [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/S
 
 ## Installation Instructions
 
-1. Download [this zip file](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip). Extract all contents to anywhere you choose.
+1. Download [the executable](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip). Click it to install IoT Inspector.
 2. Once the zip file is extracted, go inside the `IoT-Inspector-Package` folder and double-click the `IoT Inspector` shortcut icon. Do not move the icon elsewhere. Keep it within the same folder. This shortcut will take care of installing, updating, and launching IoT Inspector. See the screenshot below.
 
 ![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/bf433d06-1518-44bf-82cf-a637554bfdbe)
 
-If you're unsure, see [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)). If you don't trust us, feel free to examine the installation package yourself, which includes the plain-text Python code. 
+If you're unsure, see [sample screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)). If you don't trust us, feel free to examine the installation package yourself. 
 
 ## Running IoT Inspector
 
-1. Double-click **the same** `IoT Inspector` shortcut icon (see above screenshot). This shortcut will take care of updating and launching IoT Inspector every time.
+1. Double-click **the same** `IoT Inspector` shortcut icon (see above screenshot). This shortcut will take care of installing and launching IoT Inspector every time.
 
 ## Uninstalling IoT Inspector
-1. Delete the `IoT-Inspector-Package` folder. This will also remove all user-generated data and config files in the same folder.
-2. Use Windows' built-in functionality ("Add or Remove Programs") to remove Npcap from the system.
-
+Use Windows' built-in functionality ("Add or Remove Programs") to remove Npcap and IoT Inspector from the system.
 
 ## Questions?
 
