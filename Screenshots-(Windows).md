@@ -2,98 +2,97 @@
 
 (The instructions below apply to both Windows 10 and 11.)
 
-Download our precompiled [Zip file](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip).
+Download our [executable](https://github.com/nyu-mlab/iot-inspector-client/releases/download/Inspector2-win-x64/IoT-Inspector-Package.zip).
 
-Extract it to anywhere you like, as shown below:
+The executable can install IoT Inspector anywhere, in this case it is on the Desktop:
 
-![Screenshot 2023-08-15 130709](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/5e803c7b-f191-438a-ace2-2a5a93072932)
+<img width="1892" height="917" alt="image" src="https://github.com/user-attachments/assets/9ac2a218-e8f8-4b12-96bc-dbc28b8e6e51" />
 
-Extracting the Zip file will take a few minutes, as shown below:
+Click the IoT Inspector Installer, you will see a screen pop up, Click Yes:
 
-![Screenshot 2023-08-15 130731](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e88bdc4a-aa18-4baa-884b-510562df233b)
+<img width="1914" height="921" alt="image" src="https://github.com/user-attachments/assets/65dd9618-4ceb-4323-87e9-330beed64ce7" />
 
-Once the Zip file has been extracted, you will see the contents below. Double-click on the "IoT Inspector" shortcut icon, as shown below. Do not move the "IoT Inspector" shortcut icon elsewhere.
+You will see the install page, Click Next:
 
-![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/bf433d06-1518-44bf-82cf-a637554bfdbe)
+<img width="1911" height="874" alt="image" src="https://github.com/user-attachments/assets/eefa1095-316f-4fdd-a7d1-a0684d4069dd" />
 
-You will likely see a warning. Click "Open". If you don't trust us, you can inspect the shortcut's properties yourself. You will see that it simply runs a Python script.
+Click Install, DO NOT Change the Installation Path!!!
 
-![Screenshot 2023-08-15 131117](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/afa55e38-608b-4e2e-bf21-21f20861709d)
+<img width="1909" height="878" alt="image" src="https://github.com/user-attachments/assets/19fc304d-d58e-485f-bca7-724ab5fcf061" />
 
-Once you run the "IoT Inspector" shortcut, the installation process will start automatically, as shown below. You just sit and wait.
+Click Next again:
 
-![Screenshot 2023-08-15 131210](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/a563c942-ac12-4013-a24a-247cb0cb4803)
+<img width="1899" height="925" alt="image" src="https://github.com/user-attachments/assets/9ad561bb-6deb-4956-b447-9579e7f26678" />
 
-![Screenshot 2023-08-15 131227](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e6f16367-c062-49ea-accc-955a0e53ae20)
+Click Finish: 
+<img width="1918" height="928" alt="image" src="https://github.com/user-attachments/assets/125b5448-edf9-4e81-ae4a-93add7d1901b" />
 
-If you are asked to install Npcap, just proceed with the default configurations:
+**You completed the first step of placing the files, but not installing it**\
 
-![Screenshot 2023-08-20 at 12 45 18](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/337299b4-e259-4a7c-89e3-b82bc62af897)
-![Screenshot 2023-08-20 at 12 45 32](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/4e1a257c-ebfd-47b0-b360-844f12d67dc1)
-![Screenshot 2023-08-20 at 12 45 42](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/b94ec353-2097-4a64-9b7a-acc4cab67d81)
+Once the Installer finishes, you should see a shortcut on your Desktop, see the red highlighting, click it.
 
-The screen below will appear frozen for a few minutes, as we are installing all the necessary Python packages. Be patient.
+<img width="1912" height="921" alt="image" src="https://github.com/user-attachments/assets/6bf3680a-4e34-499a-9590-e297d7bea697" />
 
-![Screenshot 2023-08-15 131442](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/3f1e49d1-9dcf-4e76-8533-f1b80783cc9c)
+Select Yes, the batch script calls PowerShell scripts that do the installation and running IoT Inspector
 
-Once installation is successful, a browser window will open, as shown below:
+<img width="1907" height="933" alt="image" src="https://github.com/user-attachments/assets/1036f10c-f188-4ae6-b803-b6f98b91d0de" />
 
-![Screenshot 2023-08-15 133759](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/727150fe-67c8-410b-9c89-3ecb935e388b)
+Assuming you don't have NPcap Installed, (the screenshot shows if you have it), IoT Inspector will install it for you as it is a runtime dependency. If you do NOT have it, click I agree:
 
-There might be a warning (below). Click "Allow Access".
+<img width="1912" height="1036" alt="image" src="https://github.com/user-attachments/assets/1291ed85-6b8e-4885-88bf-3b89b6917f5c" />
 
-![Screenshot 2023-08-20 at 12 49 55](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/25939d5c-8743-469e-bd3a-da90a98cc424)
+<img width="1910" height="923" alt="image" src="https://github.com/user-attachments/assets/072c6e12-0f41-4dae-bd21-341d2dc69f19" />
+
+Click Next, do NOT change the boxes selected!!!!
+
+<img width="1918" height="933" alt="image" src="https://github.com/user-attachments/assets/2fc4f4a7-47cb-4c89-b2c1-16e3b9b7e8fa" />
+
+Once the Driver finished installing, Click Next:
+
+<img width="1918" height="933" alt="image" src="https://github.com/user-attachments/assets/952c9640-3b02-4e57-a06c-1ce43e5e2eaa" />
+
+Click Finish to conclude installing NPcap
+
+<img width="1914" height="923" alt="image" src="https://github.com/user-attachments/assets/b74997a9-1ee4-45c7-9776-cc7d48f52cbe" />
+
+Installing uv is done automatically, however, once installation is complete, CLOSE the terminal and create a new one. As shown in the screenshot, press enter then type exit, or just click the X
+<img width="1918" height="928" alt="image" src="https://github.com/user-attachments/assets/1cfa0957-aa8c-46d5-b245-7f2c6b6e88f8" />
+
+Click the IoT Inspector shortcut on your Desktop again, and allow PowerShell to run again, as everything is installed, you should see a screen where the python package is being downloaded. This may take a few minutes, however you only need to do this once, all future runs are much faster:
+
+<img width="1905" height="887" alt="image" src="https://github.com/user-attachments/assets/fe46d06e-207b-4d9b-8f91-0e6a41c9dd05" />
+
+Click Allow for Python to run
+
+<img width="1914" height="925" alt="image" src="https://github.com/user-attachments/assets/c6245c91-ac1f-4312-9774-bb9d75918a2c" />
 
 You're now free to use IoT Inspector!
 
 # Running IoT Inspector
 
-Just double-click on the same "IoT Inspector" shortcut icon, and you're good to go. Remember: Do not move the icon to somewhere else. If you'd like to move, move the entire "IoT-Inspector-Package" folder.
+On the first run of IoT Inspector a warning screen pops up. If you accept the risks of a slowed network, confirm you own your network or have permission from the network's owner click OK.
 
-![Screenshot 2023-08-15 131049](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/49512621-bc8b-45b3-9f05-02a236851492)
+<img width="1901" height="842" alt="image" src="https://github.com/user-attachments/assets/d1e139ab-b448-4875-a003-72a10e0003ae" />
 
-When you run IoT Inspector for the first time, you might see a screen like below -- lots of unknown devices. Just wait for a few minutes as IoT Inspector captures more data from your network:
+## Device List
+Under device list, you can see the list of all detected IoT devices from your network. **It is important to note, as of now, IoT inspector uses a default interface, so if the devices are connected wirelessly, you should be using ONLY a wireless connection.**. In Device List, you can see IP Address, MAC Address, OUI Vendor, and some other Device API output (error-ed out the moment). 
 
-![Screenshot 2023-08-15 133922](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/cf211f3e-2719-453c-b3c2-f04126e6707f)
+It also showed a upload and download bar graph of traffic over the last 60 seconds.
 
-For example, this is the screen for my Amazon Echo:
+<img width="1901" height="887" alt="image" src="https://github.com/user-attachments/assets/d9c79426-acb7-431e-be4a-7591789b8cdf" />
 
-![Screenshot 2023-08-15 134212](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/740c17b1-286e-4013-8605-bbfc68657997)
+## Overall Statistics
+This is the overall statistics page
 
-I can check what countries my Amazon Echo communicates with:
+<img width="1893" height="923" alt="image" src="https://github.com/user-attachments/assets/a210b614-5f7b-4e84-bd9b-5b15c64723ac" />
 
-![Screenshot 2023-08-15 134140](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/3f2d6524-26b5-488e-b967-5d3a2493e098)
+## Device Details (Packet Labeling)
 
-Below is a list of my devices (some renamed accordingly):
+## Settings
+Nothing is set here, just yet
 
-![device list](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/942006ca-ea69-4709-b14d-e862dfb08a10)
-
-What my devices are doing in general:
-
-![overall device activities](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e6bf3acd-98ce-4997-ae38-4a68a46d29f5)
-
-What domains my devices are communicating with in general:
-
-![overall device activities - domains](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/2827e8d6-cbe4-48c0-b7c8-17d82b4ec4f9)
-
-My iRobot is contacting these locations:
-
-![irobot countries](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/0bb8ee07-e363-4611-b175-b97b66d9de73)
-
-My Amazon Echo is talking to these domains:
-
-![echo - domains](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/410ef11d-d8af-4a91-9761-e0a9e7e19a59)
-![echo - domains - table](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/e6fed04b-22da-4c4c-8191-9756ccc255f3)
-
-Settings page:
-
-![settings](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/1e544f6e-426d-4419-b5dd-3340460bd913)
-
+<img width="1900" height="920" alt="image" src="https://github.com/user-attachments/assets/03fd0252-78c7-4109-9295-26b1937a5091" />
 
 
 # Closing IoT Inspector
-
-Click the "Quit IoT Inspector" button on the webpage, or simply close this terminal window:
-
-![Screenshot 2023-08-15 134406](https://github.com/nyu-mlab/iot-inspector-client/assets/1479070/b4ae4a14-d6c3-422f-9d60-169914ac9239)
 
