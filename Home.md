@@ -1,10 +1,10 @@
 # Documentation
 
-IoT Inspector is a New York University led research project to help everyone understand the security and privacy risks within their own smart homes.
+IoT Inspector is a New York University-led research project designed to help individuals understand the security and privacy risks associated with their own smart homes.
 
 ## For users
 
-[Download and install](https://github.com/nyu-mlab/iot-inspector-client/wiki/Download-&-Install) IoT Inspector.
+[Download and install](https://github.com/nyu-mlab/iot-inspector-client/releases/download/v3.0.0/IoT_Inspector_Installer.exe) IoT Inspector.
 
 You can find [screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)) for installing and running IoT Inspector.
 
@@ -14,7 +14,7 @@ Questions? [Talk](https://github.com/nyu-mlab/iot-inspector-client/wiki/Contact-
 
 ## For developers
 
-More details coming in September 2023.
+IoT Inspector 3 was released on October 1, 2025. We will be actively updating it for some current research. Please reach out if you have questions
 
 To learn how Inspector scans the network and captures the traffic, look at the `core/start.py` file. The relevant modules include `arp_scanner.py`, `arp_spoofer.py`, and `packet_*.py`.
 
