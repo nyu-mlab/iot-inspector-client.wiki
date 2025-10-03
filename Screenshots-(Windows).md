@@ -12,36 +12,15 @@ Click the `IoT Inspector` shortcut, highlighted in red
 
 <img width="1234" height="688" alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
 
-You will see the install page. Click Next:
+After clicking it, select yes to run the PowerShell script
 
-<img width="1911" height="874" alt="image" src="https://github.com/user-attachments/assets/eefa1095-316f-4fdd-a7d1-a0684d4069dd" />
-
-Click "Install," and do not change the installation path.
-
-<img width="1909" height="878" alt="image" src="https://github.com/user-attachments/assets/19fc304d-d58e-485f-bca7-724ab5fcf061" />
-
-Click Next again:
-
-<img width="1899" height="925" alt="image" src="https://github.com/user-attachments/assets/9ad561bb-6deb-4956-b447-9579e7f26678" />
-
-Click Finish: 
-<img width="1918" height="928" alt="image" src="https://github.com/user-attachments/assets/125b5448-edf9-4e81-ae4a-93add7d1901b" />
-
-**You completed the first step of placing the files, but did not install it**\
-
-Once the Installer finishes, you should see a shortcut on your Desktop, highlighted in red, and click it.
-
-<img width="1912" height="921" alt="image" src="https://github.com/user-attachments/assets/6bf3680a-4e34-499a-9590-e297d7bea697" />
-
-Select Yes, the batch script calls PowerShell scripts that do the installation and run IoT Inspector
-
-<img width="1907" height="933" alt="image" src="https://github.com/user-attachments/assets/1036f10c-f188-4ae6-b803-b6f98b91d0de" />
+<img width="696" height="532" alt="image" src="https://github.com/user-attachments/assets/056c8e36-4038-4aa9-8713-c6775143da76" />
 
 Assuming you don't have Npcap installed (the screenshot indicates whether you have it), IoT Inspector will install it for you, as it is a runtime dependency. If you do NOT have it, click I agree:
 
 <img width="1912" height="1036" alt="image" src="https://github.com/user-attachments/assets/1291ed85-6b8e-4885-88bf-3b89b6917f5c" />
 
-<img width="1910" height="923" alt="image" src="https://github.com/user-attachments/assets/072c6e12-0f41-4dae-bd21-341d2dc69f19" />
+<img width="1372" height="682" alt="image" src="https://github.com/user-attachments/assets/98882d18-f348-4a52-90e9-aff21481d09d" />
 
 Click Next. Do not change the selected boxes.
 
