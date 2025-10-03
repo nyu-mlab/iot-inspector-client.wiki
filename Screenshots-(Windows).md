@@ -8,9 +8,9 @@ When you download the ZIP file, you need to extract the source code, in this exa
 
 <img width="1220" height="779" alt="image" src="https://github.com/user-attachments/assets/6b9fd85d-d804-4a88-ae65-c2079fa0f8fa" />
 
-Click the IoT Inspector Installer, you will see a screen pop up, click Yes:
+Click the `IoT Inspector` shortcut, highlighted in red
 
-<img width="1914" height="921" alt="image" src="https://github.com/user-attachments/assets/65dd9618-4ceb-4323-87e9-330beed64ce7" />
+<img width="1234" height="688" alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
 
 You will see the install page. Click Next:
 
