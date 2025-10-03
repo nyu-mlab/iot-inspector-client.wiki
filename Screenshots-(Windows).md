@@ -18,24 +18,24 @@ After clicking it, select yes to run the PowerShell script
 
 Assuming you don't have Npcap installed (the screenshot indicates whether you have it), IoT Inspector will install it for you, as it is a runtime dependency. If you do NOT have it, click I agree:
 
-<img width="1912" height="1036" alt="image" src="https://github.com/user-attachments/assets/1291ed85-6b8e-4885-88bf-3b89b6917f5c" />
+<img width="741" height="623" alt="image" src="https://github.com/user-attachments/assets/456987d9-8f01-4579-9908-336ad722ee8f" />
 
 <img width="1372" height="682" alt="image" src="https://github.com/user-attachments/assets/98882d18-f348-4a52-90e9-aff21481d09d" />
 
 Click Next. Do not change the selected boxes.
 
-<img width="1918" height="933" alt="image" src="https://github.com/user-attachments/assets/2fc4f4a7-47cb-4c89-b2c1-16e3b9b7e8fa" />
+<img width="1359" height="652" alt="image" src="https://github.com/user-attachments/assets/ad40d63a-15d9-4a28-8af0-5cfa11724d7f" />
 
 Once the Driver has finished installing, click Next:
 
-<img width="1918" height="933" alt="image" src="https://github.com/user-attachments/assets/952c9640-3b02-4e57-a06c-1ce43e5e2eaa" />
+<img width="1377" height="660" alt="image" src="https://github.com/user-attachments/assets/852508e2-2868-4979-bea9-eb3db24423bf" />
 
 Click Finish to conclude installing NPcap
 
-<img width="1914" height="923" alt="image" src="https://github.com/user-attachments/assets/b74997a9-1ee4-45c7-9776-cc7d48f52cbe" />
+<img width="1251" height="674" alt="image" src="https://github.com/user-attachments/assets/24d81247-dd81-4b9f-b55b-fa9639306daa" />
 
 Installing UV is done automatically; however, once installation is complete, CLOSE the terminal and create a new one. As shown in the screenshot, press enter then type exit, or just click the X
-<img width="1918" height="928" alt="image" src="https://github.com/user-attachments/assets/1cfa0957-aa8c-46d5-b245-7f2c6b6e88f8" />
+<img width="1339" height="673" alt="image" src="https://github.com/user-attachments/assets/01c7def6-94ab-45be-91d7-1e9e87f8f1f7" />
 
 Click the IoT Inspector shortcut on your Desktop again, and allow PowerShell to run again, as everything is installed, you should see a screen where the python package is being downloaded. This may take a few minutes; however, you only need to do this once. All future runs are much faster:
 
