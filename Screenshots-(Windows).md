@@ -2,7 +2,7 @@
 
 (The instructions below apply to both Windows 10 and 11.)
 
-Download our [executable](https://github.com/nyu-mlab/iot-inspector-client/releases/download/v3.0.0/IoT_Inspector_Installer.exe).
+Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.1.zip).
 
 The executable can install IoT Inspector anywhere; in this case, it is on the Desktop:
 
