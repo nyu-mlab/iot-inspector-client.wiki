@@ -4,9 +4,9 @@
 
 Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.1.zip).
 
-The executable can install IoT Inspector anywhere; in this case, it is on the Desktop:
+When you download the ZIP file, you need to extract the source code, in this example, unzip the file
 
-<img width="1892" height="917" alt="image" src="https://github.com/user-attachments/assets/9ac2a218-e8f8-4b12-96bc-dbc28b8e6e51" />
+<img width="1220" height="779" alt="image" src="https://github.com/user-attachments/assets/6b9fd85d-d804-4a88-ae65-c2079fa0f8fa" />
 
 Click the IoT Inspector Installer, you will see a screen pop up, click Yes:
 
