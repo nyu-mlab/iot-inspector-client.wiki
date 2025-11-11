@@ -4,7 +4,7 @@ IoT Inspector is a New York University-led research project designed to help ind
 
 ## For users
 
-[Download](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.1.zip) IoT Inspector.
+[Download](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.8.zip) IoT Inspector.
 
 You can find [screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)) for installing and running IoT Inspector.
 
@@ -16,9 +16,9 @@ Questions? [Talk](https://github.com/nyu-mlab/iot-inspector-client/wiki/Contact-
 
 IoT Inspector 3 was released on October 1, 2025. We will be actively updating it for some current research. Please reach out if you have questions
 
-To learn how Inspector scans the network and captures the traffic, look at the `core/start.py` file. The relevant modules include `arp_scanner.py`, `arp_spoofer.py`, and `packet_*.py`.
+To learn how Inspector scans the network and captures traffic, refer to the [Inspector Core Library](https://github.com/nyu-mlab/inspector-core-library).
 
-To learn how Inspector constructs the user interface, follow the `ui/start.bash` command.
+To learn how Inspector constructs the user interface, follow the `start.ps1` PowerShell script. A bash script will be created for a cross-platform utility soon.
 
 See [Developers' Guide](https://github.com/nyu-mlab/iot-inspector-client/wiki/Guide-for-Developers-and-Contributors) for more information.
 
@@ -26,4 +26,4 @@ IoT Inspector also performs device identification, which predicts IoT vendors fr
 
 ## For researchers
 
-Coming in September 2023.
+Coming in early 2026.
