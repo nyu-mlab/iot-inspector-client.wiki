@@ -2,7 +2,7 @@
 
 (The instructions below apply to both Windows 10 and 11.)
 
-Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.1.zip).
+Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.8.zip).
 
 When you download the ZIP file, you need to extract the source code, in this example, unzip the file
 
