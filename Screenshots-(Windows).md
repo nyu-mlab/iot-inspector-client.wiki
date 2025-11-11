@@ -4,23 +4,35 @@
 
 Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.10.zip).
 
-When you download the ZIP file, you need to extract the source code; in this example, unzip the file.
+Save the ZIP file anywhere. Right click on the ZIP file. Select **Extract All**. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/6b9fd85d-d804-4a88-ae65-c2079fa0f8fa" />
 
-Click the `IoT Inspector` shortcut, highlighted in red.
+---
+
+Open the extracted folder. Click the **IoT Inspector** shortcut, highlighted in red.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
 
-After clicking it, select yes to run the PowerShell script.
+--- 
+
+After clicking it, you will see the dialog box below. Select **Yes** to run the PowerShell script.
 
 <img alt="image" src="https://github.com/user-attachments/assets/056c8e36-4038-4aa9-8713-c6775143da76" />
 
-Assuming you don't have Npcap installed (the screenshot indicates whether you have it), IoT Inspector will install it for you, as it is a runtime dependency. If you do NOT have it, click I agree:
+---
+
+Assuming you don't have Npcap installed (the screenshot indicates whether you have it), IoT Inspector will install it for you, as it is a runtime dependency. If you do NOT have it, click I agree: ????
 
 <img alt="image" src="https://github.com/user-attachments/assets/456987d9-8f01-4579-9908-336ad722ee8f" />
 
+---
+
+Click **I agree**.
+
 <img alt="image" src="https://github.com/user-attachments/assets/98882d18-f348-4a52-90e9-aff21481d09d" />
+
+---
 
 Click Next. Please don't change the selected boxes.
 
