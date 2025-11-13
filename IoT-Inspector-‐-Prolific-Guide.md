@@ -2,6 +2,8 @@
 
 (The instructions below apply to both Windows 10 and 11.)
 
+**Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.**
+
 Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.10.zip).
 
 Save the ZIP file anywhere. Right-click on the ZIP file. Select **Extract All**. 
@@ -63,7 +65,7 @@ Once the installation is complete, **click the X to close the terminal**
 
 ---
 
-Click Allow for Python to run.
+**Click Allow**
 
 <img alt="image" src="https://github.com/user-attachments/assets/c6245c91-ac1f-4312-9774-bb9d75918a2c" />
 
