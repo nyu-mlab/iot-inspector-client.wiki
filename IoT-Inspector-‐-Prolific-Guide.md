@@ -82,49 +82,47 @@ During the first run of IoT Inspector, a warning screen appears. **Click the `OK
 ## Device List
 Under the Device List, you can view the list of all detected IoT devices on your network.
 
-
-Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't take any action; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 30 seconds for the names to be populated**.
+Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't do anything; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 30 seconds for the names to be populated**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/427f7ec7-b951-44d3-ab7d-804728781790" />
 
 ---
 
-In our example, imagine you want to label packets with the name 'Amazon Technologies'. This is likely an Amazon IoT device. Click it, and it will take you to the Detailed Device view.
+**Double-click the link of a device called Amazon Technologies**, as this is your Amazon Echo. If you have multiple Amazon Echos, you will see duplicates of `Amazon Technologies`. You can find the IP Address from the [Alexa app](https://www.amazonforum.com/s/question/0D54P00007PgUuJSAV/how-do-i-find-the-ip-address-for-my-amazon-echo), and match the IP Address with your Echo and the specific device's IP Address.
 
-Note, there are three buttons (Highlighted in Green):
-* Inspected, if selected (red), you are actively collecting network traffic of the device.
-* Favorite, the device is on a "Favorite" list and shows on the bottom left of the screen first
-* Blocked, explicitly avoid collecting network data of the device
-
-<img alt="image" src="https://github.com/user-attachments/assets/be92b5f5-b0fd-48a1-9810-ab8df225ecf4" />
+<img alt="image" src="https://github.com/user-attachments/assets/2996b17e-c8db-4306-9fa4-7b47fceee2c7" />
 
 ## Device Details (Packet Labeling)
 
-First, scroll all the way to the top and click the `Label` button.
+**Double-click the `Label` button**.
 
-<img alt="image" src="https://github.com/user-attachments/assets/9d19e568-4333-4310-b71f-0dd0b42d83cd" />
+<img  alt="image" src="https://github.com/user-attachments/assets/d15f8b08-fa88-4d2e-83f2-284c188dfb12" />
 
-Once you click `Label`, you will see three new menu options. Click the arrows to select the correct device type, device, and label. When working with Amazon Echo, select `Smart Speaker` as the device type and choose the correct Amazon Echo. Then select the activity you will be recording. **When you are content with the labels, click the Start Button.**
+---
 
-<img alt="image" src="https://github.com/user-attachments/assets/6712af37-f21e-47c6-8796-d523adb53768" />
+You will see three new menu options. **Click the arrows to select the correct device type, device, and label**. When working with Amazon Echo, select `Smart Speaker` as the device type and choose the correct Amazon Echo. Then select the activity you will be recording. **When you are OK with the labels, click the `Start` Button.**
 
-<img alt="image" src="https://github.com/user-attachments/assets/57516820-bc34-45e2-b759-621fcb829300" />
+<img alt="image" src="https://github.com/user-attachments/assets/123eea75-7c02-46d5-a476-eeda2bcd55f3" />
 
-You will eventually see both a countdown and a `Labeling Complete` button become available to you. **When you are done completing the task, e.g., when Amazon Echo finishes reading the latest news headline, immediately click the Labeling Complete button.**
+---
 
-<img alt="image" src="https://github.com/user-attachments/assets/1de3ac24-0f35-4144-8f20-2257e1f63d9a" />
+**When you are done completing the task, e.g., after you finish waiting for two minutes without interacting with your Amazon. Click the `Labeling Complete` button.**
 
-<img alt="image" src="https://github.com/user-attachments/assets/47840e71-0370-4f1f-9af9-f526dd8e1fbf" />
+<img alt="image" src="https://github.com/user-attachments/assets/43250373-6068-4a7e-853a-a5eb634277b0" />
 
-When you click `Labeling Complete`, it may take the UI a bit to return to its default state. You should wait a bit. If you try to label immediately, you may see a message stating to wait, as shown here:
+---
+
+When you click `Labeling Complete`, it may take the UI a bit to return to its default state. If you try to label immediately, you may see a message stating to wait, as shown here:
 
 <img alt="image" src="https://github.com/user-attachments/assets/eae688cd-2aee-4cbe-ab7e-afd2c75b175d" />
 
-Once the packets are delivered, you will see a message something like the following:
+---
+
+Once the packets are delivered, you will see a message like the following. **Please repeat the Labeling process with different labels until you have completed your task.**
 
 <img alt="image" src="https://github.com/user-attachments/assets/9ee76277-b338-4663-be12-cc848539609e" />
 
-Please continue the Labeling process with different labels until you complete your task.
+---
 
 # Closing IoT Inspector
 
