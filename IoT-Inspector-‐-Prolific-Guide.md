@@ -65,6 +65,10 @@ Click Allow for Python to run.
 ---
 
 # Running IoT Inspector
+To run IoT Inspector, **Double-click the IoT Inspector icon**.
+
+**Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.** 
+
 First, you need to provide your Prolific ID and click `Submit ID`
 
 <img alt="image" src="https://github.com/user-attachments/assets/f1069bbe-22e5-41bf-b784-698995a324c6" />
@@ -76,17 +80,10 @@ During the first run of IoT Inspector, a warning screen appears. **Click the `OK
 <img alt="image" src="https://github.com/user-attachments/assets/7a291b42-1b86-4dc4-946a-87cea76e60a5" />
 
 ## Device List
-Under the Device List, you can view the list of all detected IoT devices on your network. **I'd like to point out that IoT Inspector uses a default interface; therefore, if the devices are connected wirelessly, you should use only a wireless connection. ** 
+Under the Device List, you can view the list of all detected IoT devices on your network.
 
-In Device List, you can see:
-* IP Address
-* MAC Address
-* OUI Vendor
-* Device ID API output
 
-Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't take any action; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it 15 seconds for a name to appear too**
-
-Once some devices are found, you can see what your Laptop has discovered. As shown in the screenshot, you can see bar graphs for uploads and downloads. **Note: sometimes the UI is a bit slow, THIS IS EXPECTED as it attempts to load a new graph every second.**
+Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't take any action; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 30 seconds for the names to be populated**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/427f7ec7-b951-44d3-ab7d-804728781790" />
 
@@ -137,16 +134,6 @@ Once the packets are delivered, you will see a message something like the follow
 <img alt="image" src="https://github.com/user-attachments/assets/9ee76277-b338-4663-be12-cc848539609e" />
 
 Please continue the Labeling process with different labels until you complete your task.
-
-## Overall Statistics
-This is the overall statistics page
-
-<img alt="image" src="https://github.com/user-attachments/assets/bc9e28d6-079f-48f3-bd97-0c5913d1cb88" />
-
-## Settings
-Nothing is set here, just yet
-
-<img alt="image" src="https://github.com/user-attachments/assets/8f8e0f4a-8845-457a-b115-80526a6d7c70" />
 
 # Closing IoT Inspector
 
