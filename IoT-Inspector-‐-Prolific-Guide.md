@@ -17,7 +17,7 @@ Open the extracted folder. **Double-click the IoT Inspector shortcut, highlighte
 --- 
 Click the **Open** Button
 
-<img width="1715" height="607" alt="image" src="https://github.com/user-attachments/assets/f14c4d10-3da3-42f5-b4a6-39abb7e24a60" />
+<img alt="image" src="https://github.com/user-attachments/assets/f14c4d10-3da3-42f5-b4a6-39abb7e24a60" />
 
 ---
 
