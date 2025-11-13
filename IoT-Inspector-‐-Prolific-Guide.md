@@ -98,15 +98,6 @@ Note, there are three buttons (Highlighted in Green):
 
 <img alt="image" src="https://github.com/user-attachments/assets/be92b5f5-b0fd-48a1-9810-ab8df225ecf4" />
 
-## Device Details (Overview)
-The Device Detail page first shows a much larger upload and download bar graph plotting the amount of network bits sent/received in the last 60 seconds, shown here:
-
-<img alt="image" src="https://github.com/user-attachments/assets/96e09ca7-fcc9-42d0-b9b9-e1e91023a54c" />
-
-Furthermore, if you scroll further down, you can see a table showing the hosts that communicate with your device for both upload and download traffic.
-
-<img alt="image" src="https://github.com/user-attachments/assets/ac1ea75e-e5d9-40bb-b048-bebbe1392cc8" />
-
 ## Device Details (Packet Labeling)
 
 First, scroll all the way to the top and click the `Label` button.
