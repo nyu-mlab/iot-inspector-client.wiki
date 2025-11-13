@@ -15,14 +15,19 @@ Open the extracted folder. **Double-click the IoT Inspector shortcut, highlighte
 <img alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
 
 --- 
+Click the **Open** Button
 
-After clicking it, you will see the dialog box below. Select **Yes** to run the PowerShell script.
+<img width="1715" height="607" alt="image" src="https://github.com/user-attachments/assets/f14c4d10-3da3-42f5-b4a6-39abb7e24a60" />
+
+---
+
+After clicking it, you will see the dialog box below. Click **Yes** to run the PowerShell script.
 
 <img alt="image" src="https://github.com/user-attachments/assets/056c8e36-4038-4aa9-8713-c6775143da76" />
 
 ---
 
-You will see a pop-up to install NPcap if you don't have it. Click **I agree**.
+If you see a pop-up to install NPcap, click **I agree**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/98882d18-f348-4a52-90e9-aff21481d09d" />
 
