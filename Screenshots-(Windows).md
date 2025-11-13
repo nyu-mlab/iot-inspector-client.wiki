@@ -4,13 +4,13 @@
 
 Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.10.zip).
 
-Save the ZIP file anywhere. Right click on the ZIP file. Select **Extract All**. 
+Save the ZIP file anywhere. Right-click on the ZIP file. Select **Extract All**. 
 
 <img alt="image" src="https://github.com/user-attachments/assets/6b9fd85d-d804-4a88-ae65-c2079fa0f8fa" />
 
 ---
 
-Open the extracted folder. Click the **IoT Inspector** shortcut, highlighted in red.
+Open the extracted folder. **Double-click the IoT Inspector shortcut, highlighted in red.**
 
 <img alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
 
@@ -22,49 +22,56 @@ After clicking it, you will see the dialog box below. Select **Yes** to run the 
 
 ---
 
-Assuming you don't have Npcap installed (the screenshot indicates whether you have it), IoT Inspector will install it for you, as it is a runtime dependency. If you do NOT have it, click I agree: ????
-
-<img alt="image" src="https://github.com/user-attachments/assets/456987d9-8f01-4579-9908-336ad722ee8f" />
-
----
-
-Click **I agree**.
+You will see a pop-up to install NPcap if you don't have it. Click **I agree**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/98882d18-f348-4a52-90e9-aff21481d09d" />
 
 ---
 
-Click Next. Please don't change the selected boxes.
+Click Next. Please **DO NOT** change the selected boxes.
 
 <img alt="image" src="https://github.com/user-attachments/assets/ad40d63a-15d9-4a28-8af0-5cfa11724d7f" />
 
-Once the Driver has finished installing, click Next:
+---
+
+Once the Driver has finished installing, **Click Next**:
 
 <img alt="image" src="https://github.com/user-attachments/assets/852508e2-2868-4979-bea9-eb3db24423bf" />
+
+---
 
 Click Finish to conclude installing NPcap.
 
 <img alt="image" src="https://github.com/user-attachments/assets/24d81247-dd81-4b9f-b55b-fa9639306daa" />
 
-Please note that installing UV is done automatically; however, once the installation is complete, close the terminal and create a new one. As shown in the screenshot, press enter, then type exit, or click the X
+---
+
+Once the installation is complete, **click the X to close the terminal**
+
 <img alt="image" src="https://github.com/user-attachments/assets/01c7def6-94ab-45be-91d7-1e9e87f8f1f7" />
 
-Click the IoT Inspector shortcut on your Desktop again, and allow PowerShell to run again. As everything is installed, you should see a screen where the Python package is being downloaded. This may take a few minutes, but you only need to do this once. All future runs are much faster:
+---
+
+**Double-click the IoT Inspector shortcut again**. You should see this screen, wait a few minutes.
 
 <img alt="image" src="https://github.com/user-attachments/assets/fe46d06e-207b-4d9b-8f91-0e6a41c9dd05" />
+
+---
 
 Click Allow for Python to run.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c6245c91-ac1f-4312-9774-bb9d75918a2c" />
 
-You're now free to use IoT Inspector!
+---
 
 # Running IoT Inspector
 First, you need to provide your Prolific ID and click `Submit ID`
 
 <img alt="image" src="https://github.com/user-attachments/assets/f1069bbe-22e5-41bf-b784-698995a324c6" />
 
-During the first run of IoT Inspector, a warning screen appears. If you accept the risks of a slowed network, confirm that you own your network or have permission from the network's owner, and then click OK.
+---
+
+During the first run of IoT Inspector, a warning screen appears. **Click the `OK, I understand and wish to proceed` button**
 
 <img alt="image" src="https://github.com/user-attachments/assets/7a291b42-1b86-4dc4-946a-87cea76e60a5" />
 
@@ -82,6 +89,8 @@ Note: When running IoT Inspector for the first time, you will typically see this
 Once some devices are found, you can see what your Laptop has discovered. As shown in the screenshot, you can see bar graphs for uploads and downloads. **Note: sometimes the UI is a bit slow, THIS IS EXPECTED as it attempts to load a new graph every second.**
 
 <img alt="image" src="https://github.com/user-attachments/assets/427f7ec7-b951-44d3-ab7d-804728781790" />
+
+---
 
 In our example, imagine you want to label packets with the name 'Amazon Technologies'. This is likely an Amazon IoT device. Click it, and it will take you to the Detailed Device view.
 
