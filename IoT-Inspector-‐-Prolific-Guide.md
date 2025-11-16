@@ -4,7 +4,7 @@
 
 **Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.**
 
-Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.10.zip).
+Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.11.zip).
 
 Save the ZIP file anywhere. Right-click on the ZIP file. Select **Extract All**. 
 
