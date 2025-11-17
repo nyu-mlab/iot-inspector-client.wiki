@@ -59,22 +59,33 @@ Once the installation is complete, **click the X to close the terminal**
 
 ---
 
-**Double-click the IoT Inspector shortcut again**. You should see this screen, wait a few minutes.
+**Double-click the IoT Inspector shortcut again**. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
+
+---
+
+You should see this screen. Wait a few minutes.
 
 <img alt="image" src="https://github.com/user-attachments/assets/fe46d06e-207b-4d9b-8f91-0e6a41c9dd05" />
 
 ---
 
-**Click Allow**
+**Click Allow** and IoT Inspector should automatically launch in a new browser window.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c6245c91-ac1f-4312-9774-bb9d75918a2c" />
 
 ---
 
 # Running IoT Inspector
-To run IoT Inspector, **Double-click the IoT Inspector icon**.
+
+If IoT Inspector crashes, or if you want to reset and run it again, simply close all existing browser and terminal windows that mention IoT Inspector, and **double-click the IoT Inspector icon**.
 
 **Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.** 
+
+<img alt="image" src="https://github.com/user-attachments/assets/a2408f10-84c1-42f6-9e1a-20e3ea6b62ec" />
+
+---
 
 First, you need to provide your Prolific ID and click `Submit ID`
 
