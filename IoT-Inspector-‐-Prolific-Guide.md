@@ -145,6 +145,8 @@ Once the packets are delivered, you will see a message like the following. **Ple
 
 # Closing IoT Inspector
 
-On IoT Inspector, go to Settings, and you will see an `Exit Application` button; click it to close IoT Inspector.
+On IoT Inspector, go to Settings, and you will see an `Exit Application` button; click it to close IoT Inspector, and close the browser.
 
 <img alt="image" src="https://github.com/user-attachments/assets/fcbf9f8e-6796-4456-81c8-ddd367e05020" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/e664857a-e0d3-4538-963e-aaef3e5184f6" />
