@@ -100,7 +100,7 @@ During the first run of IoT Inspector, a warning screen appears. **Click the `OK
 ## Device List
 Under the Device List, you can view the list of all detected IoT devices on your network.
 
-Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't do anything; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 30 seconds for the names to be populated**.
+Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't do anything; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 2 seconds for the names to be populated**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/427f7ec7-b951-44d3-ab7d-804728781790" />
 
@@ -124,9 +124,9 @@ You will see three new menu options. **Click the arrows to select the correct de
 
 ---
 
-**When you are done completing the task, e.g., after you finish waiting for two minutes without interacting with your Amazon. Click the `Labeling Complete` button.**
+**When you are done completing the task, e.g., after you finish waiting for two minutes without interacting with your Amazon. Click the `Labeling Complete` button.** The GUI shows the label selected and time elapsed since you pressed `Start`.
 
-<img alt="image" src="https://github.com/user-attachments/assets/43250373-6068-4a7e-853a-a5eb634277b0" />
+<img alt="image" src="https://github.com/user-attachments/assets/8ec12d82-5376-4c7d-99d0-bb819b85211b" />
 
 ---
 
@@ -136,9 +136,10 @@ When you click `Labeling Complete`, it may take the UI a bit to return to its de
 
 ---
 
-Once the packets are delivered, you will see a message like the following. **Please repeat the Labeling process with different labels until you have completed your task.**
+Once the packets are delivered, you will see a message like the following. **Please repeat the Labeling process with different labels until you have completed your task.** This table tells you how many labels you have completed so far, too. Please ensure you complete 1 label for each specific task for your Amazon Echo.
 
-<img alt="image" src="https://github.com/user-attachments/assets/9ee76277-b338-4663-be12-cc848539609e" />
+<img alt="image" src="https://github.com/user-attachments/assets/ba3c20aa-a27a-4fb5-aa69-8be227b7bb9d" />
+
 
 ---
 
