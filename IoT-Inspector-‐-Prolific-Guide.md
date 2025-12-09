@@ -145,6 +145,6 @@ Once the packets are delivered, you will see a message like the following. **Ple
 
 # Closing IoT Inspector
 
-As IoT Inspector relies on PowerShell, you need to close the terminal by clicking the `X` and then close all IoT Inspector browser windows.
+On IoT Inspector, go to Settings, and you will see an `Exit Application` button; click it to close IoT Inspector.
 
-<img alt="image" src="https://github.com/user-attachments/assets/9c147cbc-a8de-4bc8-914a-3256b946afd7" />
+<img alt="image" src="https://github.com/user-attachments/assets/fcbf9f8e-6796-4456-81c8-ddd367e05020" />
