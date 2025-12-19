@@ -95,14 +95,14 @@ First, you need to provide your Prolific ID and click `Submit ID`
 
 During the first run of IoT Inspector, a warning screen appears. **Click the `OK, I understand and wish to proceed` button**
 
-<img alt="image" src="https://github.com/user-attachments/assets/7a291b42-1b86-4dc4-946a-87cea76e60a5" />
+<img alt="image" src="https://github.com/user-attachments/assets/9c78a1d7-3a58-43f0-a502-fb2059550edf" />
 
 ## Device List
 Under the Device List, you can view the list of all detected IoT devices on your network.
 
 Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't do anything; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 2 seconds for the names to be populated**.
 
-<img alt="image" src="https://github.com/user-attachments/assets/427f7ec7-b951-44d3-ab7d-804728781790" />
+<img alt="image" src="https://github.com/user-attachments/assets/72549a72-cdde-4e01-8115-3d9da5b9e1ec" />
 
 ---
 
@@ -114,32 +114,66 @@ Note: When running IoT Inspector for the first time, you will typically see this
 
 **Double-click the `Label` button**.
 
-<img  alt="image" src="https://github.com/user-attachments/assets/d15f8b08-fa88-4d2e-83f2-284c188dfb12" />
+<img alt="image" src="https://github.com/user-attachments/assets/8ebd16db-a49c-4a6d-9c3d-23847a9d9cab" />
 
 ---
 
-You will see three new menu options. **Click the arrows to select the correct device type, device, and label**. When working with Amazon Echo, select `Smart Speaker` as the device type and choose the correct Amazon Echo. Then select the activity you will be recording. **When you are OK with the labels, click the `Start` Button.**
+You will see three new menu options. **Click the arrows to select the correct device type, device, and label**. When working with Amazon Echo, select `Smart Speaker` as the device type and choose the correct Amazon Echo. You can refer [here](https://www.amazonforum.com/s/question/0D54P00007PgUuJSAV/how-do-i-find-the-ip-address-for-my-amazon-echo) to help confirm the IP Address/Mac Address is in fact your Amazon Echo.
 
-<img alt="image" src="https://github.com/user-attachments/assets/123eea75-7c02-46d5-a476-eeda2bcd55f3" />
+Once you are certain that this is the device, click `Yes, Confirm`.
 
----
+**Note: If you wrongly select the device, you might not be eligible for payment**.
 
-**When you are done completing the task, e.g., after you finish waiting for two minutes without interacting with your Amazon. Click the `Labeling Complete` button.** The GUI shows the label selected and time elapsed since you pressed `Start`.
-
-<img alt="image" src="https://github.com/user-attachments/assets/8ec12d82-5376-4c7d-99d0-bb819b85211b" />
+<img alt="image" src="https://github.com/user-attachments/assets/9fd8ad7b-a5cc-46cf-b97a-ea789687341f" />
 
 ---
 
-When you click `Labeling Complete`, it may take the UI a bit to return to its default state. If you try to label immediately, you may see a message stating to wait, as shown here:
+If there is a mismatch, IoT Inspector will notify you. **If you indeed made a mistake, please click the `Fix it: Clear old Identity` button.
 
-<img alt="image" src="https://github.com/user-attachments/assets/eae688cd-2aee-4cbe-ab7e-afd2c75b175d" />
+<img  alt="image" src="https://github.com/user-attachments/assets/8863a53b-36c4-4288-abad-752b566c993d" />
+
+---
+When you are ready, click the **Start** Button
+
+<img alt="image" src="https://github.com/user-attachments/assets/285dfc4e-1e0e-493f-a9f5-83890cffc161" />
+
+You will eventually see a pop-up telling you to prepare for starting your activity.
+
+<img alt="image" src="https://github.com/user-attachments/assets/aa6761ed-618d-447f-9942-5f4b9d5a519a" />
+
+---
+
+Two Buttons become available:
+
+- If you feel you made a mistake on your label, click the `Cancel current labeling session`, and you will restart the labeling process and drop all collected packets.
+
+- See the Google Survey, it will tell you when to click the `Label Complete`. You can track elapsed time based on the pop-up; this will be useful for the counting idle time task that you only need to do once.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e1608d61-b52e-49ae-ae19-37d8b579c346" />
+
+---
+
+When you click `Labeling Complete`, it may take the UI a bit to return to its default state. If you try to label immediately, you may see a message stating to wait, as shown here, Please wait before starting your next task:
+
+<img alt="image" src="https://github.com/user-attachments/assets/954865b6-a54b-4bcc-8ef0-c8d4508e580e" />
 
 ---
 
 Once the packets are delivered, you will see a message like the following. **Please repeat the Labeling process with different labels until you have completed your task.** This table tells you how many labels you have completed so far, too. Please ensure you complete 1 label for each specific task for your Amazon Echo.
 
-<img alt="image" src="https://github.com/user-attachments/assets/ba3c20aa-a27a-4fb5-aa69-8be227b7bb9d" />
+<img alt="image" src="https://github.com/user-attachments/assets/30b1b1d9-ece1-447d-adaa-f8510c3f58d4" />
 
+---
+
+**Ideally, when you have fully completed your task, your table should look like the following**. Note, the Device could be Amazon Echo Show, Amazon Echo Spot, or Amazon Echo - Other.
+
+Device | Activity Label | Labels Complete
+---|---|---|
+Amazon Echo Show | Use a voice command to ask for time | 5
+Amazon Echo Show | Use a voice command to increase volume | 5
+Amazon Echo Show | Use a voice command to ask for the current weather today | 5
+Amazon Echo Show | Use a voice command to ask for latest news headlines | 5
+Amazon Echo Show | Idle Time: No Activity, just background traffic for 600 seconds | 1
 
 ---
 
@@ -147,9 +181,7 @@ Once the packets are delivered, you will see a message like the following. **Ple
 
 On IoT Inspector, go to Settings, and you will see an `Exit Application` button; click it to close IoT Inspector, and close the browser.
 
-<img alt="image" src="https://github.com/user-attachments/assets/fcbf9f8e-6796-4456-81c8-ddd367e05020" />
-
-<img alt="image" src="https://github.com/user-attachments/assets/e664857a-e0d3-4538-963e-aaef3e5184f6" />
+<img alt="image" src="https://github.com/user-attachments/assets/94e107ee-5abb-4c82-aa22-6ead8f629cae" />
 
 ---
 
@@ -158,7 +190,3 @@ On IoT Inspector, go to Settings, and you will see an `Exit Application` button;
 Do NOT forget to complete the [Google Survey](https://docs.google.com/forms/d/1Aj4PsQRr1hBUckMLSLYPUUNf5KqFGgpZYIFZ9T49k18). You need to submit the config.json and inspector.log files; they can be found in the folder where IoT Inspector is located.
 
 <img alt="image" src="https://github.com/user-attachments/assets/66955f94-7b3c-4d6d-8958-243617a4ba8b" />
-
-
-
-
