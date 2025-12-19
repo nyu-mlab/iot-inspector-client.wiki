@@ -187,6 +187,6 @@ On IoT Inspector, go to Settings, and you will see an `Exit Application` button;
 
 # Submitting Logs and Collecting Payment
 
-Do NOT forget to complete the [Google Survey](https://docs.google.com/forms/d/1Aj4PsQRr1hBUckMLSLYPUUNf5KqFGgpZYIFZ9T49k18). You need to submit the config.json and inspector.log files; they can be found in the folder where IoT Inspector is located.
+Do **NOT** forget to complete the [Google Survey](https://docs.google.com/forms/d/1Aj4PsQRr1hBUckMLSLYPUUNf5KqFGgpZYIFZ9T49k18). You need to submit the config.json and inspector.log files; they can be found in the folder where IoT Inspector is located.
 
 <img alt="image" src="https://github.com/user-attachments/assets/66955f94-7b3c-4d6d-8958-243617a4ba8b" />
