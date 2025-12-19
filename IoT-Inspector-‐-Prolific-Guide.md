@@ -4,7 +4,7 @@
 
 **Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.**
 
-Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.12.zip).
+Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.13.zip).
 
 Save the ZIP file anywhere. Right-click on the ZIP file. Select **Extract All**. 
 
@@ -150,3 +150,15 @@ On IoT Inspector, go to Settings, and you will see an `Exit Application` button;
 <img alt="image" src="https://github.com/user-attachments/assets/fcbf9f8e-6796-4456-81c8-ddd367e05020" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/e664857a-e0d3-4538-963e-aaef3e5184f6" />
+
+---
+
+# Submitting Logs and Collecting Payment
+
+Do NOT forget to complete the [Google Survey](https://docs.google.com/forms/d/1Aj4PsQRr1hBUckMLSLYPUUNf5KqFGgpZYIFZ9T49k18). You need to submit the config.json and inspector.log files; they can be found in the folder where IoT Inspector is located.
+
+<img alt="image" src="https://github.com/user-attachments/assets/66955f94-7b3c-4d6d-8958-243617a4ba8b" />
+
+
+
+
