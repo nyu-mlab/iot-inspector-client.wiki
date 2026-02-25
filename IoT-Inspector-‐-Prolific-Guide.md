@@ -79,7 +79,7 @@ You should see this screen. Wait a few minutes.
 
 # Running IoT Inspector
 
-If IoT Inspector crashes, or if you want to reset and run it again, simply close all existing browser and terminal windows that mention IoT Inspector, and **double-click the IoT Inspector icon**.
+If IoT Inspector crashes, or if you want to reset and rerun it, simply close all existing browser and terminal windows that mention IoT Inspector, and **double-click the IoT Inspector icon**.
 
 **Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.** 
 
@@ -98,15 +98,15 @@ During the first run of IoT Inspector, a warning screen appears. **Click the `OK
 <img alt="image" src="https://github.com/user-attachments/assets/9c78a1d7-3a58-43f0-a502-fb2059550edf" />
 
 ## Device List
-Under the Device List, you can view the list of all detected IoT devices on your network.
+Under the Device List, you can view all detected IoT devices on your network.
 
-Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't do anything; the UI will automatically refresh. **Also, the devices may appear as Unnamed Device, please give it about 2 seconds for the names to be populated**.
+Note: When running IoT Inspector for the first time, you will typically see this screen. Please don't do anything; the UI will automatically refresh. Also, the devices may appear as Unnamed Device. Please give it about 2 seconds for the names to be populated.
 
 <img alt="image" src="https://github.com/user-attachments/assets/72549a72-cdde-4e01-8115-3d9da5b9e1ec" />
 
 ---
 
-**Double-click the link of a device called Amazon Technologies**, as this is your Amazon Echo. If you have multiple Amazon Echos, you will see duplicates of `Amazon Technologies`. You can find the IP Address from the [Alexa app](https://www.amazonforum.com/s/question/0D54P00007PgUuJSAV/how-do-i-find-the-ip-address-for-my-amazon-echo), and match the IP Address with your Echo and the specific device's IP Address.
+**Double-click the link of a device called Amazon Technologies**, as this is your Amazon Echo. If you have multiple Amazon Echos, you will see duplicate entries for `Amazon Technologies`. You can find the IP Address from the [Alexa app](https://www.amazonforum.com/s/question/0D54P00007PgUuJSAV/how-do-i-find-the-ip-address-for-my-amazon-echo), and match the IP Address with your Echo and the specific device's IP Address.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2996b17e-c8db-4306-9fa4-7b47fceee2c7" />
 
@@ -120,7 +120,7 @@ Note: When running IoT Inspector for the first time, you will typically see this
 
 You will see three new menu options. **Click the arrows to select the correct device type, device, and label**. When working with Amazon Echo, select `Smart Speaker` as the device type and choose the correct Amazon Echo. You can refer [here](https://www.amazonforum.com/s/question/0D54P00007PgUuJSAV/how-do-i-find-the-ip-address-for-my-amazon-echo) to help confirm the IP Address/Mac Address is in fact your Amazon Echo.
 
-Once you are certain that this is the device, click `Yes, Confirm`.
+Once you are sure that this is the device, click `Yes, Confirm`.
 
 **Note: If you wrongly select the device, you might not be eligible for payment**.
 
@@ -133,11 +133,11 @@ If there is a mismatch, IoT Inspector will notify you. **If you indeed made a mi
 <img  alt="image" src="https://github.com/user-attachments/assets/8863a53b-36c4-4288-abad-752b566c993d" />
 
 ---
-When you are ready, click the **Start** Button
+When you are ready, click the **Start** Button.
 
 <img alt="image" src="https://github.com/user-attachments/assets/285dfc4e-1e0e-493f-a9f5-83890cffc161" />
 
-You will eventually see a pop-up telling you to prepare for starting your activity.
+You will eventually see a pop-up prompting you to prepare to start your activity.
 
 <img alt="image" src="https://github.com/user-attachments/assets/aa6761ed-618d-447f-9942-5f4b9d5a519a" />
 
@@ -147,32 +147,32 @@ Two Buttons become available:
 
 - If you feel you made a mistake on your label, click the `Cancel current labeling session`, and you will restart the labeling process and drop all collected packets.
 
-- See the Google Survey, it will tell you when to click the `Label Complete`. You can track elapsed time based on the pop-up; this will be useful for the counting idle time task that you only need to do once.
+- See the Google Survey, it will tell you when to click the `Label Complete`. You can track elapsed time using the pop-up; this will be useful for the idle-time-counting task, which you only need to do once.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e1608d61-b52e-49ae-ae19-37d8b579c346" />
 
 ---
 
-When you click `Labeling Complete`, it may take the UI a bit to return to its default state. If you try to label immediately, you may see a message stating to wait, as shown here, Please wait before starting your next task:
+When you click `Labeling Complete`, it may take the UI a bit to return to its default state. If you try to label immediately, you may see a message asking you to wait, as shown here: "Please wait before starting your next task."
 
 <img alt="image" src="https://github.com/user-attachments/assets/954865b6-a54b-4bcc-8ef0-c8d4508e580e" />
 
 ---
 
-Once the packets are delivered, you will see a message like the following. **Please repeat the Labeling process with different labels until you have completed your task.** This table tells you how many labels you have completed so far, too. Please ensure you complete 1 label for each specific task for your Amazon Echo.
+Once the packets are delivered, you will see a message like the following. **Please repeat the Labeling process with different labels until you have completed your task.** This table tells you how many labels you have achieved so far, too. Please ensure you complete 1 label for each specific task for your Amazon Echo.
 
 <img alt="image" src="https://github.com/user-attachments/assets/30b1b1d9-ece1-447d-adaa-f8510c3f58d4" />
 
 ---
 
-**Ideally, when you have fully completed your task, your table should look like the following**. Note, the Device could be Amazon Echo Show, Amazon Echo Spot, or Amazon Echo - Other.
+**Ideally, when you have fully completed your task, your table should look like the following**. Note: the Device could be an Amazon Echo Show, an Amazon Echo Spot, or an Amazon Echo - Other.
 
 Device | Activity Label | Labels Complete
 ---|---|---|
 Amazon Echo Show | Use a voice command to ask for time | 5
 Amazon Echo Show | Use a voice command to increase volume | 5
 Amazon Echo Show | Use a voice command to ask for the current weather today | 5
-Amazon Echo Show | Use a voice command to ask for latest news headlines | 5
+Amazon Echo Show | Use a voice command to ask for the latest news headlines | 5
 Amazon Echo Show | Idle Time: No Activity, just background traffic for 600 seconds | 1
 
 ---
@@ -187,6 +187,12 @@ On IoT Inspector, go to Settings, and you will see an `Exit Application` button;
 
 # Submitting Logs and Collecting Payment
 
-Do **NOT** forget to complete the [Google Survey](https://docs.google.com/forms/d/1Aj4PsQRr1hBUckMLSLYPUUNf5KqFGgpZYIFZ9T49k18). You need to submit the config.json and inspector.log files; they can be found in the folder where IoT Inspector is located.
+Do **NOT** forget to complete the [Google Survey](https://docs.google.com/forms/d/1Aj4PsQRr1hBUckMLSLYPUUNf5KqFGgpZYIFZ9T49k18). Please submit the config.json and inspector.log files from the folder where IoT Inspector is installed.
 
 <img alt="image" src="https://github.com/user-attachments/assets/66955f94-7b3c-4d6d-8958-243617a4ba8b" />
+
+# Potential Issues
+1. If you see an error about certificates, delete your IoT Inspector folder, restart your computer, and pick up where you left off.
+
+2. If Alexa, when you start issuing commands, seems to disconnect from the Internet, e.g., it would say something like "I'm sorry I can't help with that" or something along those lines. If this occurs, please message us on Prolific.
+
