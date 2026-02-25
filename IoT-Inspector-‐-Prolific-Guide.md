@@ -176,7 +176,7 @@ Amazon Echo Show | Use a voice command to ask for the latest news headlines | 5
 Amazon Echo Show | Idle Time: No Activity, just background traffic for 600 seconds | 1
 
 Alternatively, this is what it should look like in IoT Inspector UI
-<img alt="image" src="https://github.com/user-attachments/assets/9306fd41-d9ef-409d-8721-278ad7f5673d" />
+<img alt="final_screen" src="https://github.com/user-attachments/assets/9fe0d821-6bd5-4f29-9a13-a3fdd249cf56" />
 
 ---
 
@@ -199,5 +199,5 @@ Do **NOT** forget to complete the [Google Survey](https://docs.google.com/forms/
 
 2. If Alexa, when you start issuing commands, seems to disconnect from the Internet, e.g., it would say something like "I'm sorry I can't help with that" or something along those lines. If this occurs, please message us on Prolific.
 
-3. Please avoid downloading IoT Inspector into a folder that is being backed up by OneDrive.
+3. Please avoid downloading IoT Inspector into a folder that is being backed up by OneDrive. It is unlikely to cause issues, but still recommended.
 
