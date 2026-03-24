@@ -4,7 +4,7 @@
 
 **Before running, please confirm that your computer is connected to Wi-Fi and NOT via a direct cable connection to the Internet.**
 
-Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.13.zip).
+Download our [the source code](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.19.zip).
 
 Save the ZIP file anywhere. Right-click on the ZIP file. Select **Extract All**. 
 
@@ -195,9 +195,7 @@ Do **NOT** forget to complete the [Google Survey](https://docs.google.com/forms/
 <img alt="image" src="https://github.com/user-attachments/assets/66955f94-7b3c-4d6d-8958-243617a4ba8b" />
 
 # Potential Issues
-1. If you see an error about certificates, delete your IoT Inspector folder, restart your computer, and pick up where you left off.
+1. If Alexa, when you start issuing commands, seems to disconnect from the Internet, e.g., it would say something like "I'm sorry I can't help with that" or something along those lines. If this occurs, please report it on the survey.
 
-2. If Alexa, when you start issuing commands, seems to disconnect from the Internet, e.g., it would say something like "I'm sorry I can't help with that" or something along those lines. If this occurs, please message us on Prolific.
-
-3. Please avoid downloading IoT Inspector into a folder that is being backed up by OneDrive. It is unlikely to cause issues, but still recommended.
+2. Please avoid downloading IoT Inspector into a folder that is being backed up by OneDrive. At least the developer encountered issues with IoT Inspector when it was being backed up to OneDrive.
 
