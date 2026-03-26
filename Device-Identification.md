@@ -108,10 +108,8 @@ Response:
 - Cold start takes ~50s (GPU needs to load the model)
 - Warm requests take ~1.5s
 - Rate limited to 500 requests per hour per IP
-- Deployment code is in [dev-id/deployment/modal](https://github.com/Rameen-Mahmood/dev-id/tree/main/deployment/modal)
 
 ## Notes
 
 - Send whatever fields you have. Even just an OUI or DHCP hostname can produce a prediction.
-- The API handles both Title Case and snake_case field names so you don't need to worry about formatting.
 - Identical requests are cached in Inspector so calling multiple times for the same device is fine.
