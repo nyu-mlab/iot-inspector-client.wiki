@@ -101,6 +101,8 @@ Response:
 4. If the LLM returns unknown or fails, it falls back to the Fingerbank API
 5. Results are cached per unique `(metadata, hostnames, mac)` tuple so duplicate calls are free
 
+Full paper: https://arxiv.org/abs/2510.13817
+
 ## Infrastructure
 
 - Hosted on [Modal](https://modal.com) serverless GPUs (NVIDIA A10G)
