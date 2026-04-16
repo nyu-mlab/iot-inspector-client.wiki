@@ -4,7 +4,7 @@ IoT Inspector is a New York University-led research project designed to help ind
 
 ## For users
 
-[Download](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.20.zip) IoT Inspector.
+[Download](https://github.com/nyu-mlab/iot-inspector-client/archive/refs/tags/v3.0.21.zip) IoT Inspector.
 
 You can find [screenshots](https://github.com/nyu-mlab/iot-inspector-client/wiki/Screenshots-(Windows)) for installing and running IoT Inspector.
 
